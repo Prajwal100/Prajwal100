@@ -21,6 +21,7 @@ I build web applications from start to finish: the screens people use, the serve
 | --- | --- |
 | [Nepvox](https://nepvox.com) | AI voice platform: text to speech and speech to text, with 950+ voices in 80+ languages |
 | [Complete E-commerce](https://github.com/Prajwal100/Complete-Ecommerce-in-laravel-10) | Open-source online shop with 1,000+ stars, made with Laravel and MySQL |
+| [HRMS](https://github.com/Prajwal100/HRMS-in-laravel) | Human resource management system made with Laravel and MySQL |
 | [Jobify](https://github.com/Prajwal100/jobify-MERN) | Job portal made with React, Node.js, Express and MongoDB |
 | [Live Stream App](https://github.com/Prajwal100/live-stream-app) | Live video streaming made with React, Socket.IO, WebRTC and Docker |
 | [Blog Management](https://github.com/Prajwal100/nestjs-blog-management) | Blog API with user roles, made with NestJS, GraphQL and PostgreSQL |
